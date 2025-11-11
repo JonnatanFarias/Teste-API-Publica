@@ -1,0 +1,36 @@
+
+
+.topo{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.topo img{
+   width: 50%; 
+
+}
+
+.container_cards{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    
+}
+
+.card{
+ margin: 50px;
+ transition: 0.5s;
+}
+
+.card:hover{
+    transform: scale(1.1);  
+}
+
+span{
+    margin-left: 10px; 
+    font-size: small;
+}
+
